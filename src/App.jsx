@@ -1,22 +1,25 @@
 
-import './App.css'
+import "./App.css";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Features from "./components/Features";
+import TaskManager from "./components/TaskManager";
 
 function App() {
   return (
-    <div className="app">
-      <header>
-        <h1>TaskHub</h1>
-        <p>Manage your tasks in one place.</p>
-      </header>
-
+    <>
+      <Navbar />
       <main>
-        <h2>Welcome to TaskHub!</h2>
-        <p>Your productivity starts here.</p>
-
-        <button>Add New Task</button>
+        <Hero />
+        <Features />
+        <TaskManager />
       </main>
-    </div>
-  )
+
+      <footer className="footer">
+        <p>© 2026 TaskHub. Stay organized. Achieve more.</p>
+      </footer>
+    </>
+  );
 }
 
-export default App
+export default App;
